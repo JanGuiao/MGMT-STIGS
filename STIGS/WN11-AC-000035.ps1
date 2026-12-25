@@ -25,7 +25,7 @@
     PS C:\Users\j4n\Desktop> C:\Users\j4n\Desktop\WN11-AC-000035.ps1
 #>
 
-# YOUR CODE GOES HERE
+
 
 # STIG - Minimum Password Length (>= 14)
 
