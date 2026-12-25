@@ -26,7 +26,6 @@
     PS C:\Users\j4n\Desktop> C:\Users\j4n\Desktop\WN11-AC-000020.ps1
 #>
 
-# YOUR CODE GOES HERE
 
 $requiredHistory = 24
 
